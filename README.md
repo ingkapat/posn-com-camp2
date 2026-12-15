@@ -1,1 +1,1 @@
-C++ practice from POSN Camp 1.
+C++ practice from POSN Camp 2.
